@@ -7,7 +7,7 @@ description: "How to add Verdandi to a Bevy game, control procedural music, rend
 
 # Verdandi documentation
 
-This page brings the practical guides and public API overview together. It describes the current source in the [Verdandi repository](https://github.com/right-ward/verdandi), which targets **Rust and Bevy 0.20**. APIs can differ between repository code and older published crate versions, so check the version you install.
+This page brings the practical guides and public API overview together. It describes the current source in the [Verdandi repository](https://github.com/Irondahl/verdandi), which targets **Rust and Bevy 0.20**. APIs can differ between repository code and older published crate versions, so check the version you install.
 
 ## What Verdandi does
 
@@ -185,7 +185,7 @@ cargo run --release --no-default-features --features demo --example demo -- 1234
 
 In the demo, use **Left/Right** to change the seed, **N** for a random seed, **1–8** to toggle layers, **Up/Down** to adjust manual intensity, **A** to toggle automatic intensity, and **Space** to pause or resume playback. Seed changes take effect at the next loop boundary.
 
-On Ubuntu, Bevy's demo may require native build dependencies. See the [repository README](https://github.com/right-ward/verdandi#demo) before building.
+On Ubuntu, Bevy's demo may require native build dependencies. See the [repository README](https://github.com/Irondahl/verdandi#demo) before building.
 
 ## Use Verdandi without Bevy
 
@@ -204,7 +204,7 @@ engine.render_interleaved(&mut stereo_samples);
 
 Keep rendering at the sample rate configured in <code>MusicConfig</code> (44,100 Hz by default). The output buffer should hold stereo interleaved samples, with left and right samples paired. If your audio backend invokes callbacks on a dedicated thread, render there rather than blocking gameplay systems.
 
-For a working WAV writer, start with [examples/render_wav.rs](https://github.com/right-ward/verdandi/blob/main/examples/render_wav.rs). For a complete Bevy example, see [examples/demo.rs](https://github.com/right-ward/verdandi/blob/main/examples/demo.rs).
+For a working WAV writer, start with [examples/render_wav.rs](https://github.com/Irondahl/verdandi/blob/main/examples/render_wav.rs). For a complete Bevy example, see [examples/demo.rs](https://github.com/Irondahl/verdandi/blob/main/examples/demo.rs).
 
 ## Public API at a glance
 
@@ -219,7 +219,7 @@ For a working WAV writer, start with [examples/render_wav.rs](https://github.com
 | <code>ThemeOverrides</code> / <code>ScaleKind</code> | Pin the tonic, mode, tempo, and four-bar chord progression. |
 | <code>Engine</code> / <code>MusicShared</code> | Lower-level, Bevy-independent rendering and control. |
 
-For exact signatures and source-level documentation, start at the public [prelude](https://github.com/right-ward/verdandi/blob/main/src/lib.rs), [plugin API](https://github.com/right-ward/verdandi/blob/main/src/plugin.rs), [engine](https://github.com/right-ward/verdandi/blob/main/src/engine.rs), [composer and layers](https://github.com/right-ward/verdandi/blob/main/src/composer.rs), and [theme overrides](https://github.com/right-ward/verdandi/blob/main/src/theory.rs).
+For exact signatures and source-level documentation, start at the public [prelude](https://github.com/Irondahl/verdandi/blob/main/src/lib.rs), [plugin API](https://github.com/Irondahl/verdandi/blob/main/src/plugin.rs), [engine](https://github.com/Irondahl/verdandi/blob/main/src/engine.rs), [composer and layers](https://github.com/Irondahl/verdandi/blob/main/src/composer.rs), and [theme overrides](https://github.com/Irondahl/verdandi/blob/main/src/theory.rs).
 
 ## Current limitations
 
@@ -229,4 +229,4 @@ For exact signatures and source-level documentation, start at the public [prelud
 - Seed changes are applied at the next loop boundary rather than cutting over immediately.
 - Intensity controls layer audibility. It does not replace the host game's master-volume control.
 
-See the [audio-quality roadmap](https://github.com/right-ward/verdandi/blob/main/ROADMAP.md) for planned improvements and the [README](https://github.com/right-ward/verdandi#readme) for the latest run commands.
+See the [audio-quality roadmap](https://github.com/Irondahl/verdandi/blob/main/ROADMAP.md) for planned improvements and the [README](https://github.com/Irondahl/verdandi#readme) for the latest run commands.
