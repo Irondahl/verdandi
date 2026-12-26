@@ -1,6 +1,6 @@
 title: "Verdandi"
 description: "Seed-driven procedural music for games: evolving, layered soundtracks with repeatable musical patterns."
-url: "https://right-ward.github.io"
+url: "https://irondahl.github.io"
 baseurl: "/verdandi"
 lang: "en"
 markdown: kramdown
@@ -18,7 +18,7 @@ header_pages:
 style: dark
 listen_for_clients_preferred_style: true
 disable_google_fonts: true
-footer: '© right-ward · <a href="https://github.com/right-ward">GitHub</a> · <a href="https://right-ward.github.io/verdandi/feed.xml">Atom feed</a>'
+footer: '© Irondahl · <a href="https://github.com/Irondahl">GitHub</a> · <a href="https://irondahl.github.io/verdandi/feed.xml">Atom feed</a>'
 
 feed:
   posts_limit: 20
